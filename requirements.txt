@@ -1,0 +1,7 @@
+anthropic>=0.49.0
+python-dotenv>=1.0.0
+mss>=9.0.0
+pynput>=1.7.0
+mcp>=1.0.0
+langfuse>=2.0.0
+pillow>=10.0.0
